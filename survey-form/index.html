@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css">
+    <h1 id="title">How Do You Play Chess?</h1>
+    <p id="description">A short survey to understand players' chess experience,playing habits,preferences and strategies</p>
+  </head>
+  <body>
+    <form id="survey-form">
+      <label id="name-label" >
+        Name
+        <input id="name" type="text" required placeholder="Enter your name"></input>
+      </label>
+
+      <label id="email-label">
+        Email
+        <input id="email" type="email" required placeholder="Enter your Email"></input>
+      </label>
+
+      <label id="number-label">
+        Age (optional)
+        <input id="number" type="number" max=99 min=10 placeholder="Age"></input>
+      </label>
+
+      <label>
+        Where do you primarily play chess?
+        <select id="dropdown">
+          <option>Chess.com</option>
+          <option>Over the board</option>
+          <option>Mr.Wolf</option>
+          <option>Other</option>
+        </select>
+      </label>
+
+      <label>
+  How long have you been playing for?
+</label>
+
+<label class="option">
+  <input value="exp" type="radio" name="exp" checked>Less than a year
+</label>
+
+<label class="option">
+  <input type="radio" value="exp" name="exp" value="lo">1-3 years
+</label>
+
+<label class="option">
+  <input type="radio" value="exp" name="exp">3-5 years
+</label>
+
+<label class="option">
+  <input type="radio" name="exp" value="exp">5+ years
+</label>
+
+      <label>
+  Which aspects of your game would you like to improve? (check all that apply)
+</label>
+
+<label class="option">
+  <input type="checkbox" value="improve"> Opening tactics
+</label>
+
+<label class="option">
+  <input type="checkbox" value="improve"> Tactical awareness
+</label>
+
+<label class="option">
+  <input type="checkbox" value="improve"> Middlegame understanding
+</label>
+
+<label class="option">
+  <input type="checkbox" value="improve"> Endgame technique
+</label>
+
+<label class="option">
+  <input type="checkbox" value="improve"> Time management
+</label>
+
+      <label>
+        Describe a chess game you'll never forget
+        <textarea placeholder="I'll never forget..."></textarea>
+      </label>
+
+      <button type="submit" id="submit">Submit</submit>
+    </form>
+  </body>
+</html>
